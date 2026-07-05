@@ -1,0 +1,88 @@
+{
+  "ganesh_puja": {
+    "name": "Ganesh Puja",
+    "regions": {
+      "default": {
+        "samagri": ["Ganesh idol", "Red flowers (hibiscus)", "Durva grass", "Modak or sweets",
+                    "Incense sticks", "Camphor", "Coconut", "Betel leaves & nuts", "Red cloth", "Diya & ghee"],
+        "steps": [
+          "Clean the puja area and place the Ganesh idol on a raised platform with red cloth.",
+          "Light the diya and incense.",
+          "Offer water (Achamaniyam) and invoke Lord Ganesha with a short prayer.",
+          "Offer durva grass and red flowers while chanting 'Om Gan Ganapataye Namah'.",
+          "Perform aarti with camphor.",
+          "Offer modak as prasad.",
+          "Conclude with visarjan (immersion) prayer if applicable."
+        ],
+        "mantra": "Om Gan Ganapataye Namah"
+      },
+      "marathi": {
+        "samagri": ["Clay Ganesh idol (eco-friendly)", "Durva grass", "Jasmine/hibiscus flowers",
+                    "21 Modaks", "Coconut", "Panchamrit", "Incense", "Camphor", "Red cloth"],
+        "steps": [
+          "Install (Pranapratishtha) the clay idol with a short invocation.",
+          "Offer 21 durva blades in pairs while chanting the mantra 21 times.",
+          "Perform Shodashopachara puja (16-step worship) if time allows, or shorter Panchopachara.",
+          "Offer 21 modaks as naivedya.",
+          "Perform aarti — 'Sukhkarta Dukhharta'.",
+          "Distribute prasad to family members."
+        ],
+        "mantra": "Om Gan Ganapataye Namah"
+      }
+    }
+  },
+  "satyanarayan_katha": {
+    "name": "Satyanarayan Katha",
+    "regions": {
+      "default": {
+        "samagri": ["Photo/idol of Vishnu", "Banana leaves", "Panchamrit", "Tulsi leaves",
+                    "Fruits", "Sooji halwa (prasad)", "Betel nuts", "Kalash with water", "Diya", "Incense"],
+        "steps": [
+          "Set up the kalash (sacred pot) with mango leaves and coconut on top.",
+          "Invoke Lord Vishnu / Satyanarayan with Sankalp (statement of intent).",
+          "Recite or listen to the five chapters (adhyay) of the Satyanarayan Katha.",
+          "Offer panchamrit and fruits during the katha.",
+          "Perform aarti after the katha concludes.",
+          "Distribute prasad (sooji halwa) to all attendees."
+        ],
+        "mantra": "Om Namo Bhagavate Vasudevaya"
+      }
+    }
+  },
+  "griha_pravesh": {
+    "name": "Griha Pravesh",
+    "regions": {
+      "default": {
+        "samagri": ["Kalash", "Mango leaves", "Coconut", "Turmeric & kumkum", "Rice", "Milk (to boil over)",
+                    "Diya", "Incense", "Flowers", "Sweets"],
+        "steps": [
+          "Choose an auspicious muhurat for entry (consult panchang).",
+          "Boil milk on the stove as the first act in the new home (symbolizes prosperity).",
+          "Place a kalash at the entrance and perform a short Ganesh puja.",
+          "The homeowner enters with the right foot first, carrying the kalash or idol.",
+          "Perform Vastu Shanti puja if a priest is present.",
+          "Distribute sweets to family and neighbors."
+        ],
+        "mantra": "Om Namah Shivaya"
+      }
+    }
+  },
+  "lakshmi_puja": {
+    "name": "Lakshmi Puja",
+    "regions": {
+      "default": {
+        "samagri": ["Lakshmi & Ganesh idols", "Lotus flowers", "Rice (akshat)", "Coins/currency",
+                    "Sweets", "Diyas (multiple)", "Kumkum & turmeric", "Coconut", "Betel leaves"],
+        "steps": [
+          "Clean and decorate the puja area with rangoli.",
+          "Place Lakshmi and Ganesh idols together, facing the worshipper.",
+          "Light diyas around the house and puja area.",
+          "Offer flowers, rice, and kumkum while chanting Lakshmi mantras.",
+          "Offer sweets and perform aarti.",
+          "Keep account books / cash box near the idols (business tradition)."
+        ],
+        "mantra": "Om Shreem Mahalakshmiyei Namah"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {"name": "Guru Purnima", "date": "2026-07-15", "ritual_key": null},
+  {"name": "Raksha Bandhan", "date": "2026-08-14", "ritual_key": null},
+  {"name": "Janmashtami", "date": "2026-08-26", "ritual_key": null},
+  {"name": "Ganesh Chaturthi", "date": "2026-09-14", "ritual_key": "ganesh_puja"},
+  {"name": "Navratri Begins", "date": "2026-10-02", "ritual_key": null},
+  {"name": "Diwali (Lakshmi Puja)", "date": "2026-11-08", "ritual_key": "lakshmi_puja"}
+]
